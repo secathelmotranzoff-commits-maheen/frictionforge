@@ -1,0 +1,6 @@
+{
+  "name": "FrictionForge — 5-Friction AI Product Factory",
+  "description": "Turn your business blueprint into a tested, DPDP-compliant AI Enquiry & Lead Widget ready to deploy in 60 seconds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
